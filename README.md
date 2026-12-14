@@ -164,6 +164,7 @@ sh <(wget -O - https://raw.githubusercontent.com/cyyself/wg-bench/master/openwrt
 | Intel Celeron(R) J4125           | Linux pve / 6.2.16               | 2.12 Gbits/sec | |
 | Intel Xeon Silver 4210R          | Linux pve / 6.2.16               | 2.31 Gbits/sec | |
 | OrangePi 5 / Rockchip rk3588s*   | Armbian23.8.1 / 5.10.110 / -R    | 2.35 Gbits/sec | |
+| XFUSION FusionXpark GB10         | Ubuntu 24.04 / 7.0.0-1027-nvidia | 2.38 Gbits/sec | |
 | AMD EPYC 7D12                    | Linux pve / 6.2.16               | 2.45 Gbits/sec | |
 | Intel Celeron N5105*             | Debian bookworm / 6.1.38         | 2.46 Gbits/sec | |
 | Intel Xeon E3-1220               | Debian bookworm / 6.1.37         | 2.47 Gbits/sec | |
@@ -218,6 +219,7 @@ sh <(wget -O - https://raw.githubusercontent.com/cyyself/wg-bench/master/openwrt
 | Intel Core i9 13905H*            | Arch Linux / 6.10.3              | 10.5 Gbits/sec | |
 | MacBook Pro 2024 / Apple M4 Pro  | Debian sid / 6.11.2              | 10.5 Gbits/sec | 4 core VM (VMware Fusion 13.6.2) |
 | MacBook Air 2024 / Apple M3      | Ubuntu 24.04 / 6.10.14-linuxkit  | 10.8 Gbits/sec | 5 core VM (Docker Desktop 4.46.0) |
+| ZimaBoard 2 1664 / Intel N150 | ZimaOS 1.8.1 / 6.18.9 | 3.13 Gbits/sec | CPU at 3.6GHz, cpufreq governor: performance |
 | AMD Ryzen 7 5800X | Fedora 45 / 7.3.6-300 | 2.95 Gbits/sec | CPU at 4.8GHz |
 
 If you have more results to show, PR is welcomed.
