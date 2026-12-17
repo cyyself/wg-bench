@@ -220,6 +220,7 @@ sh <(wget -O - https://raw.githubusercontent.com/cyyself/wg-bench/master/openwrt
 | MacBook Pro 2024 / Apple M4 Pro  | Debian sid / 6.11.2              | 10.5 Gbits/sec | 4 core VM (VMware Fusion 13.6.2) |
 | MacBook Air 2024 / Apple M3      | Ubuntu 24.04 / 6.10.14-linuxkit  | 10.8 Gbits/sec | 5 core VM (Docker Desktop 4.46.0) |
 | ZimaBoard 2 1664 / Intel N150 | ZimaOS 1.8.1 / 6.18.9 | 3.13 Gbits/sec | CPU at 3.6GHz, cpufreq governor: performance |
+| AMD Ryzen 7 5800X | Fedora 45 / 7.3.6-300 | 2.95 Gbits/sec | CPU at 4.8GHz |
 
 If you have more results to show, PR is welcomed.
 
